@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "98a2",
+      "name": "hema",
+      "email": "hema@gmail.com",
+      "mobile": "1234567890",
+      "departmemt": "CSE",
+      "course": "Mern stack"
+    },
+    {
+      "id": "e6c4",
+      "name": "swathi",
+      "email": "swathi@gmail.com",
+      "mobile": "7884930983",
+      "departmemt": "EEE",
+      "course": "Data Science"
+    }
+  ]
+}

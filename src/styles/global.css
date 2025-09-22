@@ -1,0 +1,35 @@
+*{
+    padding:0;
+    margin:0;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 75px;
+    background-color: #002671;
+    color: white;
+}
+
+.left{
+    width:30%;
+}
+
+.right{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 50%;
+}
+
+.image{
+    height: 200px;
+    width: 100%;
+}
+
+.a{
+    color: white;
+    text-decoration: none;
+}
